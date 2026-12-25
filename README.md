@@ -83,3 +83,7 @@ The original extension and extension casing are preserved.
 ```powershell
 .\.tools\dotnet\dotnet.exe test TokenArtTagger.slnx
 ```
+
+## License
+
+TokenArtTagger is available under the [MIT + No Capture License (MITNC-1.1)](LICENSE).
